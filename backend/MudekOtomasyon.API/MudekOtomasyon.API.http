@@ -1,0 +1,6 @@
+@MudekOtomasyon.API_HostAddress = http://localhost:5081
+
+GET {{MudekOtomasyon.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

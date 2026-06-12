@@ -1,0 +1,54 @@
+Week 1 API Test Report
+
+Project: Yazilim Muhendisligi Group Project Grup 3
+Tester Role: Test Engineer
+Scope: Auth endpoints and initial API validation
+Date: 16.05.2026
+
+1. Prepared Test Requests
+   The following Postman requests were prepared under tests:
+
+* W1 - Register Success
+* W1 - Login Success
+* ERR - Login Wrong Password
+* ERR - Register Duplicate Email
+* ERR - Invalid Endpoint 404
+* ERR - Unauthorized Protected Endpoint
+* ERR - Login Empty Body
+* ERR - Register Missing Fields
+* ERR - Invalid Token Format
+* ERR - Expired Token
+
+2. Remote Environment Result
+   Auth endpoint tests were attempted against the remote environment.
+   Observed result:
+
+* Requests timed out
+  Because of this, expected HTTP responses such as 200, 201, 400, 401, and 404 could not be verified.
+
+3. Local Environment Attempt
+   The backend project was downloaded and local execution was attempted.
+   Actions performed:
+
+* .NET SDK availability was verified
+* Project opened in Visual Studio
+* NuGet restore was attempted
+* dotnet restore MudekArchive.Backend.csproj completed successfully
+
+Observed blocker:
+
+* The project still failed during build
+* Multiple Program.cs / top-level statement conflicts were observed
+* Missing dependency/build issues were observed for packages such as EntityFrameworkCore, JwtBearer, and IdentityModel
+
+4. Conclusion
+   Postman test scenarios were prepared successfully.
+   However, endpoint verification could not be completed because:
+
+* remote environment returned timeout
+* local backend could not be built successfully
+
+5. Status
+   Result: Blocked
+   Reason: Backend environment/build issue
+   Next Step: Wait for backend team clarification or corrected runnable project structure

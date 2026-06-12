@@ -1,0 +1,1844 @@
+﻿{
+    "users":  [
+                  {
+                      "adSoyad":  "Sistem Yöneticisi",
+                      "email":  "admin@mudek.edu.tr",
+                      "rol":  "Süper Admin",
+                      "bolum":  "Bilgisayar Mühendisliği",
+                      "durum":  "Aktif"
+                  },
+                  {
+                      "adSoyad":  "Nursena Bayğın",
+                      "email":  "nursena.baygin@mudek.edu.tr",
+                      "rol":  "Ders Hocası",
+                      "bolum":  "Bilgisayar Mühendisliği",
+                      "durum":  "Aktif"
+                  },
+                  {
+                      "adSoyad":  "Mehmet Bayğın",
+                      "email":  "mehmet.baygin@mudek.edu.tr",
+                      "rol":  "Bölüm Koordinatörü",
+                      "bolum":  "Bilgisayar Mühendisliği",
+                      "durum":  "Aktif"
+                  }
+              ],
+    "departments":  [
+                        {
+                            "id":  1,
+                            "fakulte":  "Mühendislik Fakültesi",
+                            "bolum":  "Bilgisayar Mühendisliği",
+                            "egitimDili":  "Türkçe",
+                            "peo":  "Programı tamamlayan mezunlarımızın; bilgisayar mühendisliği alanında edindiği bilgi ve becerilerini kullanarak ulusal ve uluslararası düzeyde başarılı mühendisler olmaları, etik değerlere sahip, çevre ve toplum bilincinde bireyler olarak çalışmaları beklenmektedir."
+                        }
+                    ],
+    "basariHedefleri":  [
+                            {
+                                "id":  1,
+                                "kod":  "BH1",
+                                "aciklama":  "Mezunların %80i mesleki alanda çalışıyor olmalıdır",
+                                "ilgiliPcler":  [
+                                                    "PÇ1",
+                                                    "PÇ2",
+                                                    "PÇ4"
+                                                ],
+                                "basari":  "%80 istihdam oranı"
+                            },
+                            {
+                                "id":  2,
+                                "kod":  "BH2",
+                                "aciklama":  "Mezunların %60ı mezuniyetten sonra 2 yıl içinde kariyerinde ilerlemiş olmalıdır",
+                                "ilgiliPcler":  [
+                                                    "PÇ2",
+                                                    "PÇ3",
+                                                    "PÇ10"
+                                                ],
+                                "basari":  "%60 kariyer gelişimi"
+                            },
+                            {
+                                "id":  3,
+                                "kod":  "BH3",
+                                "aciklama":  "Mezunların %70i ulusal veya uluslararası projelerde yer almış olmalıdır",
+                                "ilgiliPcler":  [
+                                                    "PÇ3",
+                                                    "PÇ6",
+                                                    "PÇ11"
+                                                ],
+                                "basari":  "%70 proje katılımı"
+                            },
+                            {
+                                "id":  4,
+                                "kod":  "BH4",
+                                "aciklama":  "Mezunların %50si lisansüstü eğitime devam etmiş olmalıdır",
+                                "ilgiliPcler":  [
+                                                    "PÇ1",
+                                                    "PÇ8"
+                                                ],
+                                "basari":  "%50 lisansüstü eğitim"
+                            },
+                            {
+                                "id":  5,
+                                "kod":  "BH5",
+                                "aciklama":  "Mezunların %90ı etik ve mesleki sorumluluklarını yerine getirmektedir",
+                                "ilgiliPcler":  [
+                                                    "PÇ9",
+                                                    "PÇ11"
+                                                ],
+                                "basari":  "%90 etik sorumluluk"
+                            }
+                        ],
+    "courses":  [
+                    {
+                        "id":  1,
+                        "dersKodu":  "BM101",
+                        "dersAdi":  "Programlamaya Giriş",
+                        "donem":  "2025-2026 Güz",
+                        "kredi":  "3",
+                        "akts":  "5",
+                        "bolum":  "Bilgisayar Mühendisliği",
+                        "instructorId":  2,
+                        "ogrenciler":  [
+                                           {
+                                               "ogrenciNo":  "210101001",
+                                               "adSoyad":  "Ahmet Kaya"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101002",
+                                               "adSoyad":  "Ayşe Demir"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101003",
+                                               "adSoyad":  "Mehmet Çelik"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101004",
+                                               "adSoyad":  "Fatma Yıldız"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101005",
+                                               "adSoyad":  "Ali Şahin"
+                                           }
+                                       ],
+                        "degerlendirmeler":  [
+                                                 {
+                                                     "id":  101,
+                                                     "ad":  "Vize",
+                                                     "yuzde":  40,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 },
+                                                 {
+                                                     "id":  102,
+                                                     "ad":  "Final",
+                                                     "yuzde":  60,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 }
+                                             ]
+                    },
+                    {
+                        "id":  2,
+                        "dersKodu":  "BM102",
+                        "dersAdi":  "Matematik I",
+                        "donem":  "2025-2026 Güz",
+                        "kredi":  "4",
+                        "akts":  "6",
+                        "bolum":  "Bilgisayar Mühendisliği",
+                        "instructorId":  3,
+                        "ogrenciler":  [
+                                           {
+                                               "ogrenciNo":  "210101001",
+                                               "adSoyad":  "Ahmet Kaya"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101002",
+                                               "adSoyad":  "Ayşe Demir"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101006",
+                                               "adSoyad":  "Zeynep Arslan"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101007",
+                                               "adSoyad":  "Emre Koç"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101008",
+                                               "adSoyad":  "Selin Öz"
+                                           }
+                                       ],
+                        "degerlendirmeler":  [
+                                                 {
+                                                     "id":  201,
+                                                     "ad":  "Vize",
+                                                     "yuzde":  40,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 },
+                                                 {
+                                                     "id":  202,
+                                                     "ad":  "Final",
+                                                     "yuzde":  60,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 }
+                                             ]
+                    },
+                    {
+                        "id":  3,
+                        "dersKodu":  "BM201",
+                        "dersAdi":  "Veri Yapıları ve Algoritmalar",
+                        "donem":  "2025-2026 Güz",
+                        "kredi":  "3",
+                        "akts":  "5",
+                        "bolum":  "Bilgisayar Mühendisliği",
+                        "instructorId":  2,
+                        "ogrenciler":  [
+                                           {
+                                               "ogrenciNo":  "210101001",
+                                               "adSoyad":  "Ahmet Kaya"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101003",
+                                               "adSoyad":  "Mehmet Çelik"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101006",
+                                               "adSoyad":  "Zeynep Arslan"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101009",
+                                               "adSoyad":  "Burak Aydın"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101010",
+                                               "adSoyad":  "Merve Güneş"
+                                           }
+                                       ],
+                        "degerlendirmeler":  [
+                                                 {
+                                                     "id":  301,
+                                                     "ad":  "Vize",
+                                                     "yuzde":  40,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 },
+                                                 {
+                                                     "id":  302,
+                                                     "ad":  "Final",
+                                                     "yuzde":  60,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 }
+                                             ]
+                    },
+                    {
+                        "id":  4,
+                        "dersKodu":  "BM202",
+                        "dersAdi":  "Nesne Yönelimli Programlama",
+                        "donem":  "2025-2026 Bahar",
+                        "kredi":  "3",
+                        "akts":  "5",
+                        "bolum":  "Bilgisayar Mühendisliği",
+                        "instructorId":  2,
+                        "ogrenciler":  [
+                                           {
+                                               "ogrenciNo":  "210101002",
+                                               "adSoyad":  "Ayşe Demir"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101004",
+                                               "adSoyad":  "Fatma Yıldız"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101007",
+                                               "adSoyad":  "Emre Koç"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101010",
+                                               "adSoyad":  "Merve Güneş"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101011",
+                                               "adSoyad":  "Can Yılmaz"
+                                           }
+                                       ],
+                        "degerlendirmeler":  [
+                                                 {
+                                                     "id":  401,
+                                                     "ad":  "Vize",
+                                                     "yuzde":  40,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 },
+                                                 {
+                                                     "id":  402,
+                                                     "ad":  "Final",
+                                                     "yuzde":  60,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 }
+                                             ]
+                    },
+                    {
+                        "id":  5,
+                        "dersKodu":  "BM203",
+                        "dersAdi":  "Bilgisayar Mimarisi",
+                        "donem":  "2025-2026 Bahar",
+                        "kredi":  "3",
+                        "akts":  "4",
+                        "bolum":  "Bilgisayar Mühendisliği",
+                        "instructorId":  3,
+                        "ogrenciler":  [
+                                           {
+                                               "ogrenciNo":  "210101001",
+                                               "adSoyad":  "Ahmet Kaya"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101005",
+                                               "adSoyad":  "Ali Şahin"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101008",
+                                               "adSoyad":  "Selin Öz"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101009",
+                                               "adSoyad":  "Burak Aydın"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101011",
+                                               "adSoyad":  "Can Yılmaz"
+                                           }
+                                       ],
+                        "degerlendirmeler":  [
+                                                 {
+                                                     "id":  501,
+                                                     "ad":  "Vize",
+                                                     "yuzde":  40,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 },
+                                                 {
+                                                     "id":  502,
+                                                     "ad":  "Final",
+                                                     "yuzde":  60,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 }
+                                             ]
+                    },
+                    {
+                        "id":  6,
+                        "dersKodu":  "BM301",
+                        "dersAdi":  "Veritabanı Yönetim Sistemleri",
+                        "donem":  "2025-2026 Güz",
+                        "kredi":  "3",
+                        "akts":  "5",
+                        "bolum":  "Bilgisayar Mühendisliği",
+                        "instructorId":  3,
+                        "ogrenciler":  [
+                                           {
+                                               "ogrenciNo":  "210101003",
+                                               "adSoyad":  "Mehmet Çelik"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101006",
+                                               "adSoyad":  "Zeynep Arslan"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101007",
+                                               "adSoyad":  "Emre Koç"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101010",
+                                               "adSoyad":  "Merve Güneş"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101012",
+                                               "adSoyad":  "Deniz Kara"
+                                           }
+                                       ],
+                        "degerlendirmeler":  [
+                                                 {
+                                                     "id":  601,
+                                                     "ad":  "Vize",
+                                                     "yuzde":  40,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 },
+                                                 {
+                                                     "id":  602,
+                                                     "ad":  "Final",
+                                                     "yuzde":  60,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 }
+                                             ]
+                    },
+                    {
+                        "id":  7,
+                        "dersKodu":  "BM302",
+                        "dersAdi":  "İşletim Sistemleri",
+                        "donem":  "2025-2026 Güz",
+                        "kredi":  "3",
+                        "akts":  "5",
+                        "bolum":  "Bilgisayar Mühendisliği",
+                        "instructorId":  2,
+                        "ogrenciler":  [
+                                           {
+                                               "ogrenciNo":  "210101001",
+                                               "adSoyad":  "Ahmet Kaya"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101004",
+                                               "adSoyad":  "Fatma Yıldız"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101009",
+                                               "adSoyad":  "Burak Aydın"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101012",
+                                               "adSoyad":  "Deniz Kara"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101013",
+                                               "adSoyad":  "Ece Polat"
+                                           }
+                                       ],
+                        "degerlendirmeler":  [
+                                                 {
+                                                     "id":  701,
+                                                     "ad":  "Vize",
+                                                     "yuzde":  40,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 },
+                                                 {
+                                                     "id":  702,
+                                                     "ad":  "Final",
+                                                     "yuzde":  60,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 }
+                                             ]
+                    },
+                    {
+                        "id":  8,
+                        "dersKodu":  "BM303",
+                        "dersAdi":  "Bilgisayar Ağları",
+                        "donem":  "2025-2026 Bahar",
+                        "kredi":  "3",
+                        "akts":  "4",
+                        "bolum":  "Bilgisayar Mühendisliği",
+                        "instructorId":  3,
+                        "ogrenciler":  [
+                                           {
+                                               "ogrenciNo":  "210101002",
+                                               "adSoyad":  "Ayşe Demir"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101005",
+                                               "adSoyad":  "Ali Şahin"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101008",
+                                               "adSoyad":  "Selin Öz"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101011",
+                                               "adSoyad":  "Can Yılmaz"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101013",
+                                               "adSoyad":  "Ece Polat"
+                                           }
+                                       ],
+                        "degerlendirmeler":  [
+                                                 {
+                                                     "id":  801,
+                                                     "ad":  "Vize",
+                                                     "yuzde":  40,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 },
+                                                 {
+                                                     "id":  802,
+                                                     "ad":  "Final",
+                                                     "yuzde":  60,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 }
+                                             ]
+                    },
+                    {
+                        "id":  9,
+                        "dersKodu":  "BM401",
+                        "dersAdi":  "Yapay Zeka",
+                        "donem":  "2025-2026 Güz",
+                        "kredi":  "3",
+                        "akts":  "5",
+                        "bolum":  "Bilgisayar Mühendisliği",
+                        "instructorId":  2,
+                        "ogrenciler":  [
+                                           {
+                                               "ogrenciNo":  "210101003",
+                                               "adSoyad":  "Mehmet Çelik"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101006",
+                                               "adSoyad":  "Zeynep Arslan"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101010",
+                                               "adSoyad":  "Merve Güneş"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101012",
+                                               "adSoyad":  "Deniz Kara"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101014",
+                                               "adSoyad":  "Murat Tan"
+                                           }
+                                       ],
+                        "degerlendirmeler":  [
+                                                 {
+                                                     "id":  901,
+                                                     "ad":  "Vize",
+                                                     "yuzde":  40,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 },
+                                                 {
+                                                     "id":  902,
+                                                     "ad":  "Final",
+                                                     "yuzde":  60,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 }
+                                             ]
+                    },
+                    {
+                        "id":  10,
+                        "dersKodu":  "BM402",
+                        "dersAdi":  "Yazılım Mühendisliği",
+                        "donem":  "2025-2026 Bahar",
+                        "kredi":  "3",
+                        "akts":  "5",
+                        "bolum":  "Bilgisayar Mühendisliği",
+                        "instructorId":  3,
+                        "ogrenciler":  [
+                                           {
+                                               "ogrenciNo":  "210101001",
+                                               "adSoyad":  "Ahmet Kaya"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101007",
+                                               "adSoyad":  "Emre Koç"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101011",
+                                               "adSoyad":  "Can Yılmaz"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101013",
+                                               "adSoyad":  "Ece Polat"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101014",
+                                               "adSoyad":  "Murat Tan"
+                                           }
+                                       ],
+                        "degerlendirmeler":  [
+                                                 {
+                                                     "id":  1001,
+                                                     "ad":  "Vize",
+                                                     "yuzde":  40,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 },
+                                                 {
+                                                     "id":  1002,
+                                                     "ad":  "Final",
+                                                     "yuzde":  60,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 }
+                                             ]
+                    },
+                    {
+                        "id":  11,
+                        "dersKodu":  "BM403",
+                        "dersAdi":  "Bitirme Projesi",
+                        "donem":  "2025-2026 Bahar",
+                        "kredi":  "4",
+                        "akts":  "8",
+                        "bolum":  "Bilgisayar Mühendisliği",
+                        "instructorId":  2,
+                        "ogrenciler":  [
+                                           {
+                                               "ogrenciNo":  "210101004",
+                                               "adSoyad":  "Fatma Yıldız"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101008",
+                                               "adSoyad":  "Selin Öz"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101009",
+                                               "adSoyad":  "Burak Aydın"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101012",
+                                               "adSoyad":  "Deniz Kara"
+                                           },
+                                           {
+                                               "ogrenciNo":  "210101014",
+                                               "adSoyad":  "Murat Tan"
+                                           }
+                                       ],
+                        "degerlendirmeler":  [
+                                                 {
+                                                     "id":  1101,
+                                                     "ad":  "Vize",
+                                                     "yuzde":  40,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 },
+                                                 {
+                                                     "id":  1102,
+                                                     "ad":  "Final",
+                                                     "yuzde":  60,
+                                                     "sorular":  [
+
+                                                                 ],
+                                                     "notlar":  {
+
+                                                                }
+                                                 }
+                                             ]
+                    }
+                ],
+    "learningOutcomes":  [
+                             {
+                                 "id":  1,
+                                 "courseId":  1,
+                                 "code":  "DÇ1",
+                                 "description":  "Temel programlama kavramlarını açıklayabilme"
+                             },
+                             {
+                                 "id":  2,
+                                 "courseId":  1,
+                                 "code":  "DÇ2",
+                                 "description":  "Döngü ve koşul yapılarını kullanarak program yazabilme"
+                             },
+                             {
+                                 "id":  3,
+                                 "courseId":  1,
+                                 "code":  "DÇ3",
+                                 "description":  "Fonksiyon tanımlayarak modüler kod geliştirebilme"
+                             },
+                             {
+                                 "id":  4,
+                                 "courseId":  2,
+                                 "code":  "DÇ1",
+                                 "description":  "Limit ve türev kavramlarını açıklayabilme"
+                             },
+                             {
+                                 "id":  5,
+                                 "courseId":  2,
+                                 "code":  "DÇ2",
+                                 "description":  "İntegral hesaplamalarını yapabilme"
+                             },
+                             {
+                                 "id":  6,
+                                 "courseId":  2,
+                                 "code":  "DÇ3",
+                                 "description":  "Matematik problemlerini mühendislik uygulamalarına dönüştürebilme"
+                             },
+                             {
+                                 "id":  7,
+                                 "courseId":  3,
+                                 "code":  "DÇ1",
+                                 "description":  "Temel veri yapılarını (dizi, liste, ağaç) açıklayabilme"
+                             },
+                             {
+                                 "id":  8,
+                                 "courseId":  3,
+                                 "code":  "DÇ2",
+                                 "description":  "Algoritma karmaşıklığını analiz edebilme"
+                             },
+                             {
+                                 "id":  9,
+                                 "courseId":  3,
+                                 "code":  "DÇ3",
+                                 "description":  "Sıralama ve arama algoritmalarını uygulayabilme"
+                             },
+                             {
+                                 "id":  10,
+                                 "courseId":  4,
+                                 "code":  "DÇ1",
+                                 "description":  "Sınıf ve nesne kavramlarını açıklayabilme"
+                             },
+                             {
+                                 "id":  11,
+                                 "courseId":  4,
+                                 "code":  "DÇ2",
+                                 "description":  "Kalıtım ve çok biçimlilik ilkelerini uygulayabilme"
+                             },
+                             {
+                                 "id":  12,
+                                 "courseId":  4,
+                                 "code":  "DÇ3",
+                                 "description":  "Tasarım kalıplarını kullanarak yazılım geliştirebilme"
+                             },
+                             {
+                                 "id":  13,
+                                 "courseId":  5,
+                                 "code":  "DÇ1",
+                                 "description":  "İşlemci mimarisini ve bileşenlerini açıklayabilme"
+                             },
+                             {
+                                 "id":  14,
+                                 "courseId":  5,
+                                 "code":  "DÇ2",
+                                 "description":  "Bellek hiyerarşisini ve önbellek yapısını analiz edebilme"
+                             },
+                             {
+                                 "id":  15,
+                                 "courseId":  5,
+                                 "code":  "DÇ3",
+                                 "description":  "Assembly dili ile temel programlar yazabilme"
+                             },
+                             {
+                                 "id":  16,
+                                 "courseId":  6,
+                                 "code":  "DÇ1",
+                                 "description":  "İlişkisel veritabanı tasarımı yapabilme"
+                             },
+                             {
+                                 "id":  17,
+                                 "courseId":  6,
+                                 "code":  "DÇ2",
+                                 "description":  "SQL sorguları yazabilme ve optimize edebilme"
+                             },
+                             {
+                                 "id":  18,
+                                 "courseId":  6,
+                                 "code":  "DÇ3",
+                                 "description":  "Normalizasyon kurallarını uygulayabilme"
+                             },
+                             {
+                                 "id":  19,
+                                 "courseId":  7,
+                                 "code":  "DÇ1",
+                                 "description":  "Süreç yönetimi ve zamanlama algoritmalarını açıklayabilme"
+                             },
+                             {
+                                 "id":  20,
+                                 "courseId":  7,
+                                 "code":  "DÇ2",
+                                 "description":  "Bellek yönetimi tekniklerini analiz edebilme"
+                             },
+                             {
+                                 "id":  21,
+                                 "courseId":  7,
+                                 "code":  "DÇ3",
+                                 "description":  "Deadlock kavramını ve çözüm yöntemlerini açıklayabilme"
+                             },
+                             {
+                                 "id":  22,
+                                 "courseId":  8,
+                                 "code":  "DÇ1",
+                                 "description":  "OSI ve TCP/IP modellerini açıklayabilme"
+                             },
+                             {
+                                 "id":  23,
+                                 "courseId":  8,
+                                 "code":  "DÇ2",
+                                 "description":  "Ağ protokollerini analiz edebilme"
+                             },
+                             {
+                                 "id":  24,
+                                 "courseId":  8,
+                                 "code":  "DÇ3",
+                                 "description":  "Temel ağ güvenliği kavramlarını uygulayabilme"
+                             },
+                             {
+                                 "id":  25,
+                                 "courseId":  9,
+                                 "code":  "DÇ1",
+                                 "description":  "Makine öğrenmesi algoritmalarını açıklayabilme"
+                             },
+                             {
+                                 "id":  26,
+                                 "courseId":  9,
+                                 "code":  "DÇ2",
+                                 "description":  "Yapay sinir ağlarını tasarlayabilme"
+                             },
+                             {
+                                 "id":  27,
+                                 "courseId":  9,
+                                 "code":  "DÇ3",
+                                 "description":  "Gerçek veri setleri üzerinde model eğitebilme"
+                             },
+                             {
+                                 "id":  28,
+                                 "courseId":  10,
+                                 "code":  "DÇ1",
+                                 "description":  "Yazılım geliştirme süreçlerini açıklayabilme"
+                             },
+                             {
+                                 "id":  29,
+                                 "courseId":  10,
+                                 "code":  "DÇ2",
+                                 "description":  "Gereksinim analizi ve tasarım dokümanı hazırlayabilme"
+                             },
+                             {
+                                 "id":  30,
+                                 "courseId":  10,
+                                 "code":  "DÇ3",
+                                 "description":  "Yazılım test süreçlerini uygulayabilme"
+                             },
+                             {
+                                 "id":  31,
+                                 "courseId":  11,
+                                 "code":  "DÇ1",
+                                 "description":  "Gerçek bir problemi analiz edip çözüm geliştirebilme"
+                             },
+                             {
+                                 "id":  32,
+                                 "courseId":  11,
+                                 "code":  "DÇ2",
+                                 "description":  "Proje yönetimi tekniklerini uygulayabilme"
+                             },
+                             {
+                                 "id":  33,
+                                 "courseId":  11,
+                                 "code":  "DÇ3",
+                                 "description":  "Teknik rapor ve sunum hazırlayabilme"
+                             }
+                         ],
+    "outcomeMappings":  [
+                            {
+                                "id":  1,
+                                "pcId":  1,
+                                "ocId":  1,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  2,
+                                "pcId":  2,
+                                "ocId":  1,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  3,
+                                "pcId":  4,
+                                "ocId":  1,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  4,
+                                "pcId":  1,
+                                "ocId":  2,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  5,
+                                "pcId":  2,
+                                "ocId":  2,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  6,
+                                "pcId":  4,
+                                "ocId":  2,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  7,
+                                "pcId":  1,
+                                "ocId":  3,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  8,
+                                "pcId":  2,
+                                "ocId":  3,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  9,
+                                "pcId":  6,
+                                "ocId":  3,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  10,
+                                "pcId":  1,
+                                "ocId":  4,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  11,
+                                "pcId":  2,
+                                "ocId":  4,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  12,
+                                "pcId":  5,
+                                "ocId":  4,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  13,
+                                "pcId":  1,
+                                "ocId":  5,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  14,
+                                "pcId":  2,
+                                "ocId":  5,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  15,
+                                "pcId":  5,
+                                "ocId":  5,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  16,
+                                "pcId":  1,
+                                "ocId":  6,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  17,
+                                "pcId":  2,
+                                "ocId":  6,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  18,
+                                "pcId":  8,
+                                "ocId":  6,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  19,
+                                "pcId":  1,
+                                "ocId":  7,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  20,
+                                "pcId":  2,
+                                "ocId":  7,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  21,
+                                "pcId":  4,
+                                "ocId":  7,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  22,
+                                "pcId":  1,
+                                "ocId":  8,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  23,
+                                "pcId":  2,
+                                "ocId":  8,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  24,
+                                "pcId":  4,
+                                "ocId":  8,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  25,
+                                "pcId":  1,
+                                "ocId":  9,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  26,
+                                "pcId":  2,
+                                "ocId":  9,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  27,
+                                "pcId":  4,
+                                "ocId":  9,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  28,
+                                "pcId":  1,
+                                "ocId":  10,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  29,
+                                "pcId":  2,
+                                "ocId":  10,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  30,
+                                "pcId":  3,
+                                "ocId":  10,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  31,
+                                "pcId":  1,
+                                "ocId":  11,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  32,
+                                "pcId":  2,
+                                "ocId":  11,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  33,
+                                "pcId":  3,
+                                "ocId":  11,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  34,
+                                "pcId":  1,
+                                "ocId":  12,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  35,
+                                "pcId":  3,
+                                "ocId":  12,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  36,
+                                "pcId":  4,
+                                "ocId":  12,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  37,
+                                "pcId":  1,
+                                "ocId":  13,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  38,
+                                "pcId":  4,
+                                "ocId":  13,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  39,
+                                "pcId":  5,
+                                "ocId":  13,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  40,
+                                "pcId":  1,
+                                "ocId":  14,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  41,
+                                "pcId":  4,
+                                "ocId":  14,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  42,
+                                "pcId":  5,
+                                "ocId":  14,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  43,
+                                "pcId":  1,
+                                "ocId":  15,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  44,
+                                "pcId":  4,
+                                "ocId":  15,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  45,
+                                "pcId":  7,
+                                "ocId":  15,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  46,
+                                "pcId":  1,
+                                "ocId":  16,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  47,
+                                "pcId":  2,
+                                "ocId":  16,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  48,
+                                "pcId":  3,
+                                "ocId":  16,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  49,
+                                "pcId":  1,
+                                "ocId":  17,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  50,
+                                "pcId":  2,
+                                "ocId":  17,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  51,
+                                "pcId":  4,
+                                "ocId":  17,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  52,
+                                "pcId":  1,
+                                "ocId":  18,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  53,
+                                "pcId":  2,
+                                "ocId":  18,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  54,
+                                "pcId":  3,
+                                "ocId":  18,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  55,
+                                "pcId":  1,
+                                "ocId":  19,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  56,
+                                "pcId":  2,
+                                "ocId":  19,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  57,
+                                "pcId":  4,
+                                "ocId":  19,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  58,
+                                "pcId":  1,
+                                "ocId":  20,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  59,
+                                "pcId":  2,
+                                "ocId":  20,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  60,
+                                "pcId":  4,
+                                "ocId":  20,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  61,
+                                "pcId":  1,
+                                "ocId":  21,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  62,
+                                "pcId":  2,
+                                "ocId":  21,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  63,
+                                "pcId":  9,
+                                "ocId":  21,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  64,
+                                "pcId":  1,
+                                "ocId":  22,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  65,
+                                "pcId":  4,
+                                "ocId":  22,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  66,
+                                "pcId":  7,
+                                "ocId":  22,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  67,
+                                "pcId":  1,
+                                "ocId":  23,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  68,
+                                "pcId":  2,
+                                "ocId":  23,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  69,
+                                "pcId":  4,
+                                "ocId":  23,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  70,
+                                "pcId":  1,
+                                "ocId":  24,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  71,
+                                "pcId":  4,
+                                "ocId":  24,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  72,
+                                "pcId":  9,
+                                "ocId":  24,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  73,
+                                "pcId":  1,
+                                "ocId":  25,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  74,
+                                "pcId":  2,
+                                "ocId":  25,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  75,
+                                "pcId":  5,
+                                "ocId":  25,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  76,
+                                "pcId":  1,
+                                "ocId":  26,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  77,
+                                "pcId":  2,
+                                "ocId":  26,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  78,
+                                "pcId":  3,
+                                "ocId":  26,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  79,
+                                "pcId":  1,
+                                "ocId":  27,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  80,
+                                "pcId":  2,
+                                "ocId":  27,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  81,
+                                "pcId":  5,
+                                "ocId":  27,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  82,
+                                "pcId":  2,
+                                "ocId":  28,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  83,
+                                "pcId":  3,
+                                "ocId":  28,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  84,
+                                "pcId":  6,
+                                "ocId":  28,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  85,
+                                "pcId":  2,
+                                "ocId":  29,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  86,
+                                "pcId":  3,
+                                "ocId":  29,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  87,
+                                "pcId":  7,
+                                "ocId":  29,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  88,
+                                "pcId":  2,
+                                "ocId":  30,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  89,
+                                "pcId":  3,
+                                "ocId":  30,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  90,
+                                "pcId":  10,
+                                "ocId":  30,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  91,
+                                "pcId":  2,
+                                "ocId":  31,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  92,
+                                "pcId":  3,
+                                "ocId":  31,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  93,
+                                "pcId":  11,
+                                "ocId":  31,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  94,
+                                "pcId":  2,
+                                "ocId":  32,
+                                "correlationLevel":  2
+                            },
+                            {
+                                "id":  95,
+                                "pcId":  6,
+                                "ocId":  32,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  96,
+                                "pcId":  10,
+                                "ocId":  32,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  97,
+                                "pcId":  3,
+                                "ocId":  33,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  98,
+                                "pcId":  7,
+                                "ocId":  33,
+                                "correlationLevel":  3
+                            },
+                            {
+                                "id":  99,
+                                "pcId":  11,
+                                "ocId":  33,
+                                "correlationLevel":  2
+                            }
+                        ],
+    "evaluations":  [
+                        {
+                            "id":  1,
+                            "ocId":  1,
+                            "attainmentRate":  85.5,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 86, \"odev\": 83, \"sinav\": 88}"
+                        },
+                        {
+                            "id":  2,
+                            "ocId":  2,
+                            "attainmentRate":  78,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 79, \"odev\": 80, \"sinav\": 75}"
+                        },
+                        {
+                            "id":  3,
+                            "ocId":  3,
+                            "attainmentRate":  82,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 81, \"odev\": 85, \"sinav\": 80}"
+                        },
+                        {
+                            "id":  4,
+                            "ocId":  4,
+                            "attainmentRate":  70,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 70, \"odev\": 72, \"sinav\": 68}"
+                        },
+                        {
+                            "id":  5,
+                            "ocId":  5,
+                            "attainmentRate":  72.5,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 73, \"odev\": 75, \"sinav\": 70}"
+                        },
+                        {
+                            "id":  6,
+                            "ocId":  6,
+                            "attainmentRate":  68,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 68, \"odev\": 71, \"sinav\": 65}"
+                        },
+                        {
+                            "id":  7,
+                            "ocId":  7,
+                            "attainmentRate":  80,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 80, \"odev\": 82, \"sinav\": 78}"
+                        },
+                        {
+                            "id":  8,
+                            "ocId":  8,
+                            "attainmentRate":  75.5,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 76, \"odev\": 78, \"sinav\": 73}"
+                        },
+                        {
+                            "id":  9,
+                            "ocId":  9,
+                            "attainmentRate":  77,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 77, \"odev\": 79, \"sinav\": 75}"
+                        },
+                        {
+                            "id":  10,
+                            "ocId":  10,
+                            "attainmentRate":  83,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 83, \"odev\": 85, \"sinav\": 81}"
+                        },
+                        {
+                            "id":  11,
+                            "ocId":  11,
+                            "attainmentRate":  79.5,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 80, \"odev\": 82, \"sinav\": 77}"
+                        },
+                        {
+                            "id":  12,
+                            "ocId":  12,
+                            "attainmentRate":  81,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 81, \"odev\": 83, \"sinav\": 79}"
+                        },
+                        {
+                            "id":  13,
+                            "ocId":  13,
+                            "attainmentRate":  74,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 74, \"odev\": 76, \"sinav\": 72}"
+                        },
+                        {
+                            "id":  14,
+                            "ocId":  14,
+                            "attainmentRate":  76.5,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 77, \"odev\": 79, \"sinav\": 74}"
+                        },
+                        {
+                            "id":  15,
+                            "ocId":  15,
+                            "attainmentRate":  73,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 73, \"odev\": 75, \"sinav\": 71}"
+                        },
+                        {
+                            "id":  16,
+                            "ocId":  16,
+                            "attainmentRate":  88,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 88, \"odev\": 90, \"sinav\": 86}"
+                        },
+                        {
+                            "id":  17,
+                            "ocId":  17,
+                            "attainmentRate":  85.5,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 86, \"odev\": 88, \"sinav\": 83}"
+                        },
+                        {
+                            "id":  18,
+                            "ocId":  18,
+                            "attainmentRate":  84,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 84, \"odev\": 86, \"sinav\": 82}"
+                        },
+                        {
+                            "id":  19,
+                            "ocId":  19,
+                            "attainmentRate":  77,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 77, \"odev\": 79, \"sinav\": 75}"
+                        },
+                        {
+                            "id":  20,
+                            "ocId":  20,
+                            "attainmentRate":  74.5,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 75, \"odev\": 77, \"sinav\": 72}"
+                        },
+                        {
+                            "id":  21,
+                            "ocId":  21,
+                            "attainmentRate":  76,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 76, \"odev\": 78, \"sinav\": 74}"
+                        },
+                        {
+                            "id":  22,
+                            "ocId":  22,
+                            "attainmentRate":  81,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 81, \"odev\": 83, \"sinav\": 79}"
+                        },
+                        {
+                            "id":  23,
+                            "ocId":  23,
+                            "attainmentRate":  79,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 79, \"odev\": 81, \"sinav\": 77}"
+                        },
+                        {
+                            "id":  24,
+                            "ocId":  24,
+                            "attainmentRate":  83.5,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 84, \"odev\": 86, \"sinav\": 81}"
+                        },
+                        {
+                            "id":  25,
+                            "ocId":  25,
+                            "attainmentRate":  86,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 86, \"odev\": 88, \"sinav\": 84}"
+                        },
+                        {
+                            "id":  26,
+                            "ocId":  26,
+                            "attainmentRate":  82.5,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 83, \"odev\": 85, \"sinav\": 80}"
+                        },
+                        {
+                            "id":  27,
+                            "ocId":  27,
+                            "attainmentRate":  84,
+                            "calculationDate":  "2025-12-15",
+                            "rawData":  "{\"lab\": 84, \"odev\": 86, \"sinav\": 82}"
+                        },
+                        {
+                            "id":  28,
+                            "ocId":  28,
+                            "attainmentRate":  87,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 87, \"odev\": 89, \"sinav\": 85}"
+                        },
+                        {
+                            "id":  29,
+                            "ocId":  29,
+                            "attainmentRate":  85,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 85, \"odev\": 87, \"sinav\": 83}"
+                        },
+                        {
+                            "id":  30,
+                            "ocId":  30,
+                            "attainmentRate":  83.5,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 84, \"odev\": 86, \"sinav\": 81}"
+                        },
+                        {
+                            "id":  31,
+                            "ocId":  31,
+                            "attainmentRate":  90,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 90, \"odev\": 92, \"sinav\": 88}"
+                        },
+                        {
+                            "id":  32,
+                            "ocId":  32,
+                            "attainmentRate":  88.5,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 89, \"odev\": 91, \"sinav\": 86}"
+                        },
+                        {
+                            "id":  33,
+                            "ocId":  33,
+                            "attainmentRate":  91,
+                            "calculationDate":  "2026-01-15",
+                            "rawData":  "{\"lab\": 91, \"odev\": 93, \"sinav\": 89}"
+                        }
+                    ],
+    "pukoCycles":  [
+                       {
+                           "id":  1,
+                           "courseId":  1,
+                           "problemDefinition":  "Öğrencilerin temel programlama kavramlarını anlamakta güçlük çektiği tespit edildi",
+                           "actionPlan":  "Laboratuvar saatleri artırılacak ve ek alıştırmalar hazırlanacak",
+                           "status":  "Tamamlandı",
+                           "improvementDate":  "2025-12-01"
+                       },
+                       {
+                           "id":  2,
+                           "courseId":  2,
+                           "problemDefinition":  "Matematik I dersinde başarı oranı beklenenin altında kaldı",
+                           "actionPlan":  "Haftalık problem çözme seansları düzenlenecek",
+                           "status":  "Devam Ediyor",
+                           "improvementDate":  "2026-01-15"
+                       },
+                       {
+                           "id":  3,
+                           "courseId":  3,
+                           "problemDefinition":  "Veri yapıları konusunda algoritma analizi eksikliği gözlemlendi",
+                           "actionPlan":  "Algoritma görselleştirme araçları derse entegre edilecek",
+                           "status":  "Tamamlandı",
+                           "improvementDate":  "2025-11-15"
+                       },
+                       {
+                           "id":  4,
+                           "courseId":  4,
+                           "problemDefinition":  "Nesne yönelimli tasarım kalıpları konusunda uygulama eksikliği var",
+                           "actionPlan":  "Gerçek proje tabanlı ödevler verilecek",
+                           "status":  "Planlandı",
+                           "improvementDate":  "2026-03-01"
+                       },
+                       {
+                           "id":  5,
+                           "courseId":  6,
+                           "problemDefinition":  "SQL optimizasyonu konusunda yetersizlik tespit edildi",
+                           "actionPlan":  "Veri tabanı performans analizi laboratuvarı eklenecek",
+                           "status":  "Devam Ediyor",
+                           "improvementDate":  "2026-02-01"
+                       },
+                       {
+                           "id":  6,
+                           "courseId":  9,
+                           "problemDefinition":  "Yapay zeka modellerinin gerçek veri üzerinde uygulanmasında eksiklik var",
+                           "actionPlan":  "Kaggle yarışmaları ve gerçek veri projeleri zorunlu hale getirilecek",
+                           "status":  "Planlandı",
+                           "improvementDate":  "2026-04-01"
+                       },
+                       {
+                           "id":  7,
+                           "courseId":  11,
+                           "problemDefinition":  "Bitirme projelerinde dokümantasyon kalitesi yetersiz bulundu",
+                           "actionPlan":  "Teknik yazım atölyesi zorunlu hale getirilecek",
+                           "status":  "Tamamlandı",
+                           "improvementDate":  "2025-10-01"
+                       }
+                   ],
+    "surveys":  [
+                    {
+                        "id":  1,
+                        "title":  "BM101 Dönem Sonu Memnuniyet Anketi",
+                        "description":  null,
+                        "createdAt":  "2025-12-20"
+                    },
+                    {
+                        "id":  2,
+                        "title":  "BM102 Dönem Sonu Memnuniyet Anketi",
+                        "description":  null,
+                        "createdAt":  "2025-12-20"
+                    },
+                    {
+                        "id":  3,
+                        "title":  "BM201 Dönem Sonu Memnuniyet Anketi",
+                        "description":  null,
+                        "createdAt":  "2025-12-20"
+                    },
+                    {
+                        "id":  4,
+                        "title":  "BM202 Dönem Sonu Memnuniyet Anketi",
+                        "description":  null,
+                        "createdAt":  "2026-01-20"
+                    },
+                    {
+                        "id":  5,
+                        "title":  "BM301 Dönem Sonu Memnuniyet Anketi",
+                        "description":  null,
+                        "createdAt":  "2025-12-20"
+                    },
+                    {
+                        "id":  6,
+                        "title":  "BM401 Dönem Sonu Memnuniyet Anketi",
+                        "description":  null,
+                        "createdAt":  "2025-12-20"
+                    },
+                    {
+                        "id":  7,
+                        "title":  "BM402 Dönem Sonu Memnuniyet Anketi",
+                        "description":  null,
+                        "createdAt":  "2026-01-20"
+                    },
+                    {
+                        "id":  8,
+                        "title":  "BM403 Bitirme Projesi Değerlendirme Anketi",
+                        "description":  null,
+                        "createdAt":  "2026-01-20"
+                    }
+                ]
+}

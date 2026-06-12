@@ -1,0 +1,30 @@
+name: MÜDEK CI Pipeline
+
+on:
+  push:
+    branches: [ main, dev, feature/auth ]
+  pull_request:
+    branches: [ main, dev ]
+
+jobs:
+  build-and-test:
+    name: Build & Test (.NET)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Kodu indir
+        uses: actions/checkout@v4
+
+      - name: .NET 9 kur
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+
+      - name: Bağımlılıkları yükle
+        run: dotnet restore backend/MudekOtomasyon.slnx
+
+      - name: Derle
+        run: dotnet build backend/MudekOtomasyon.slnx --no-restore --configuration Release
+
+      - name: Başarı mesajı
+        run: echo "✅ Build başarılı ve dosya yapısı doğrulandı!"

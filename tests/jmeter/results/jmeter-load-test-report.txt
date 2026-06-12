@@ -1,0 +1,40 @@
+JMeter Load Test Report
+
+Project: Yazilim Muhendisligi Group Project Grup 3
+Tester Role: Test Engineer
+Scope: Login endpoint load test preparation
+Date: 16.05.2026
+
+1. Test Plan Preparation
+   A JMeter test plan was prepared for the login endpoint.
+   Prepared items:
+
+* Thread Group
+* HTTP Request sampler for login
+* HTTP Header Manager
+* View Results Tree
+* Summary Report
+
+2. Intended Load Test Setup
+   Planned load test configuration:
+
+* 50 virtual users
+* 10 seconds ramp-up
+* login endpoint target
+
+3. Observed Result
+   The JMeter structure and load test plan were created.
+   However, meaningful sample results could not be verified because the backend/API environment could not be validated successfully during the test process.
+
+4. Environment Limitation
+   Remote environment requests timed out.
+   Local backend execution was also attempted, but the backend could not be built successfully because of project/build issues.
+
+5. Conclusion
+   JMeter load test preparation was completed.
+   Actual performance metrics such as average response time and error rate could not be finalized because the target backend environment was not stably available.
+
+6. Status
+   Result: Blocked
+   Reason: Backend environment / API availability issue
+   Next Step: Re-run JMeter load test after backend becomes available
